@@ -1,0 +1,11 @@
+1. powiadamia ze cos się zmieniło i reszta kodu reaguje na to i zmienia w interfejsie żeby było widoczne. gdyby nie było jakbyśmy cos zmienli interfejs nadal pokazywałby stare dane
+2.Bo temperaturę display zależy od temperaturę.
+3.zmenia temperaturę i opis pogody. polaczony przez binding komendy przycisk
+4.bindable:
+cityName
+temperaturę
+weatherdescription
+
+obliczalne:
+
+weatherdisplay
